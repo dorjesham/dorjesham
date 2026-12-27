@@ -1,27 +1,13 @@
 # dorjesham
 
-**AI-assisted software systems · Product engineering**
+**Independent software engineering · Applied AI research**
 
-I explore how AI can make complex software workflows more understandable, reliable, and useful. My public projects span applied AI, data-driven backends, and interactive product interfaces.
+I explore how AI can make software more understandable, reliable, and useful.
 
----
+### Research interests
 
-## Selected work
+- Human–AI collaboration and software comprehension
+- Evidence-driven software systems
+- Thoughtful, accessible product engineering
 
-### [CreAI Studio](https://github.com/dorjesham/creaistudio-front)
-
-A frontend prototype exploring interactive storytelling and branching narrative design. Built with React, TypeScript, and Vite.
-
-### Football AI Report API
-
-A backend project for football intelligence reports and sports-data services, built with NestJS, Prisma, and MySQL.
-
----
-
-## Engineering interests
-
-- Applied AI and human–AI interaction
-- Reliable APIs and data systems
-- Product interfaces and software design
-
-I value clear documentation, reproducible work, and practical evidence over unsupported claims.
+Selected research and open-source releases will appear here when they are ready to share, with documentation and reproducible evidence.
