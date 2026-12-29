@@ -1,4 +1,4 @@
-# dorjesham
+# DORJISHAM
 
 **Independent software engineering · Applied AI research**
 
